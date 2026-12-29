@@ -1,3 +1,4 @@
+//Q. A teacher records attendance for 7 students using 1 for present and 0 for Absent. Write a program to count how many students are present and how many are absent. 
 #include<stdio.h>
 void main() 
 {
